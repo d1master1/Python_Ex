@@ -1,0 +1,94 @@
+[
+    {
+        "id": 1,
+        "name": "Иван Иванов",
+        "username": "ivanov",
+        "email": "ivan@mail.com",
+        "address": {
+            "street": "ул. Ленина, д. 10",
+            "suite": "квартира 5",
+            "city": "Москва",
+            "zipcode": "101000",
+            "geo": {
+                "lat": "55.7558",
+                "lng": "37.6173"
+            }
+        },
+        "phone": "+7 (495) 123-45-67",
+        "website": "ivan.ru",
+        "company": {
+            "name": "Ивановская компания",
+            "catchPhrase": "Доверие и качество",
+            "bs": "поставка товаров"
+        }
+    },
+    {
+        "id": 2,
+        "name": "Мария Смирнова",
+        "username": "maria",
+        "email": "maria@mail.com",
+        "address": {
+            "street": "пр. Мира, д. 20",
+            "suite": "офис 12",
+            "city": "Санкт-Петербург",
+            "zipcode": "190000",
+            "geo": {
+                "lat": "59.9343",
+                "lng": "30.3351"
+            }
+        },
+        "phone": "+7 (812) 987-65-43",
+        "website": "maria-spb.ru",
+        "company": {
+            "name": "Смирновская фирма",
+            "catchPhrase": "Инновации для будущего",
+            "bs": "разработка программного обеспечения"
+        }
+    },
+    {
+        "id": 3,
+        "name": "Алексей Петров",
+        "username": "aleksey",
+        "email": "aleksey@mail.com",
+        "address": {
+            "street": "ул. Советская, д. 35",
+            "suite": "квартира 8",
+            "city": "Новосибирск",
+            "zipcode": "630000",
+            "geo": {
+                "lat": "55.0084",
+                "lng": "82.9357"
+            }
+        },
+        "phone": "+7 (383) 555-11-22",
+        "website": "aleksey-nsk.ru",
+        "company": {
+            "name": "Петровский холдинг",
+            "catchPhrase": "Качество в каждом проекте",
+            "bs": "строительные услуги"
+        }
+    },
+    {
+        "id": 4,
+        "name": "Елена Кузнецова",
+        "username": "elena",
+        "email": "elena@mail.com",
+        "address": {
+            "street": "ул. Пушкина, д. 50",
+            "suite": "офис 3",
+            "city": "Казань",
+            "zipcode": "420000",
+            "geo": {
+                "lat": "55.7962",
+                "lng": "49.1064"
+            }
+        },
+        "phone": "+7 (843) 222-33-44",
+        "website": "elena-kazan.ru",
+        "company": {
+            "name": "Казанская мастерская",
+            "catchPhrase": "Творчество и качество",
+            "bs": "дизайн интерьеров"
+        }
+    }
+]
