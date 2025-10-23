@@ -1,0 +1,23 @@
+[
+    {
+        "id": 1,
+        "name": "Дима",
+        "email": "dima1234@email.com",
+        "city": "Майкоп",
+        "status": "active"
+    },
+    {
+        "id": 2,
+        "name": "Руслан",
+        "email": "ruslan@email.com",
+        "city": "Майкоп",
+        "status": "inactive"
+    },
+    {
+        "id": 3,
+        "name": "Иван",
+        "email": "ivan1423@email.com",
+        "city": "Белореченск",
+        "status": "active"
+    }
+]
