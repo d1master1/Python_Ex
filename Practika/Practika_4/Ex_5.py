@@ -29,6 +29,13 @@ def save_users(users):
     with open(FILE_NAME, 'w', encoding='utf-8') as f:
         json.dump(users, f, indent=4, ensure_ascii=False)
 
+def print_user_info(user):
+    print(f"ID - {user['id']} | Имя: {user['name']} | Username: {user['username']} | Email: {user['email']}"
+          f" | "f"Phone: {user['phone']} | Website: {user['website']}")
+    print(f"    | Город: {user['address']['city']} | Адрес: {user['address']['street']}, {user['address']['suite']} | "
+          f"Zipcode: {user['address']['zipcode']}")
+    print(f"    | Компания: {user['company']['name']} | CatchPhrase: {user['company']['catchPhrase']} | BS: {user['company']['bs']}")
+
 def search_by_name(users):
     while True:
         name_query = input("Введите имя для поиска (или 'exit' для выхода): ").strip()
@@ -38,7 +45,7 @@ def search_by_name(users):
         if results:
             print(f"Найдено {len(results)} пользователя(-ей):")
             for user in results:
-                print(f"ID: {user['id']}, Имя: {user['name']}, Город: {user['address']['city']}")
+                print_user_info(user)
         else:
             print("Пользователи с таким именем не найдены.")
 
@@ -51,35 +58,41 @@ def search_by_city(users):
         if results:
             print(f"Найдено {len(results)} пользователя(-ей):")
             for user in results:
-                print(f"ID: {user['id']}, Имя: {user['name']}, Город: {user['address']['city']}")
+                print_user_info(user)
         else:
             print("Пользователи из такого города не найдены.")
 
 def delete_user_by_id(users):
     while True:
+        user_id_input = input("Введите ID пользователя для удаления (или 'exit' для выхода): ").strip()
+        if user_id_input.lower() == 'exit':
+            break
         try:
-            user_id_input = input("Введите ID пользователя для удаления (или 'exit' для выхода): ").strip()
-            if user_id_input.lower() == 'exit':
-                break
             user_id = int(user_id_input)
-            user_found = False
-            for user in users:
-                if user['id'] == user_id:
+        except ValueError:
+            print("Пожалуйста, введите корректный числовой ID.")
+            continue
+        user_found = False
+        for user in users:
+            if user['id'] == user_id:
+                # Подтверждение удаления
+                print(f"Вы хотите удалить пользователя:\n")
+                print_user_info(user)
+                confirm = input("Введите 'y' для подтверждения удаления, любой другой для отмены: ").strip().lower()
+                if confirm == 'y':
                     users.remove(user)
                     save_users(users)
                     print(f"Пользователь с ID {user_id} удален и файл обновлен.")
-                    user_found = True
-                    break
-            if not user_found:
-                print("Пользователь с таким ID не найден.")
-        except ValueError:
-            print("Пожалуйста, введите корректный числовой ID.")
+                else:
+                    print("Удаление отменено.")
+                user_found = True
+                break
+        if not user_found:
+            print("Пользователь с таким ID не найден.")
 
 def main():
-    # Попытка загрузить существующие данные из файла
     users = load_users()
     if not users:
-        # Если файл пуст или не найден, скачиваем новые данные
         users = fetch_and_save_users()
 
     while True:
