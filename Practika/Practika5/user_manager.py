@@ -4,7 +4,7 @@ import os
 FILE_NAME = 'users.json'
 
 def load_users():
-    """Загружает список пользователей из файла или создает его, если нет или файл пустой."""
+    # Загружает список пользователей из файла или создает его, если нет или файл пустой
     if not os.path.exists(FILE_NAME):
         with open(FILE_NAME, 'w', encoding='utf-8') as f:
             json.dump([], f, ensure_ascii=False, indent=4)
@@ -20,12 +20,12 @@ def load_users():
             return []
 
 def save_users(users):
-    """Сохраняет список пользователей в файл."""
+    # Сохраняет список пользователей в файл
     with open(FILE_NAME, 'w', encoding='utf-8') as f:
         json.dump(users, f, ensure_ascii=False, indent=4)
 
 def show_users(users):
-    """Выводит всех пользователей в виде таблицы."""
+    # Выводит всех пользователей в виде таблицы
     if not users:
         print("Список пользователей пуст")
         return
@@ -35,7 +35,7 @@ def show_users(users):
         print(f"{user['id']:<5} {user['name']:<20} {user['email']:<30} {user['city']:<15} {user['status']:<10}")
 
 def add_user(users):
-    """Добавляет нового пользователя."""
+    # Добавляет нового пользователя
     name = input("Введите имя: ").strip()
     email = input("Введите email: ").strip()
     city = input("Введите город: ").strip()
@@ -55,7 +55,7 @@ def add_user(users):
     print("Пользователь добавлен.")
 
 def find_users_by_name(users):
-    """Ищет пользователей по имени."""
+    # Ищет пользователей по имени
     search_name = input("Введите имя для поиска: ").strip().lower()
     found = [user for user in users if search_name in user['name'].lower()]
     if not found:
@@ -67,7 +67,7 @@ def find_users_by_name(users):
             print(f"{user['id']:<5} {user['name']:<20} {user['email']:<30} {user['city']:<15} {user['status']:<10}")
 
 def delete_user_by_id(users):
-    """Удаляет пользователя по ID."""
+    # Удаляет пользователя по ID
     show_users(users)
     try:
         user_id = int(input("Введите ID пользователя для удаления: "))
@@ -82,7 +82,7 @@ def delete_user_by_id(users):
     print("Пользователь с таким ID не найден.")
 
 def toggle_user_status(users):
-    """Переключает статус пользователя по ID."""
+    # Переключает статус пользователя по ID
     try:
         user_id = int(input("Введите ID пользователя для изменения статуса: "))
     except ValueError:

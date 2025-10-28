@@ -4,7 +4,7 @@
         "name": "Дима",
         "email": "dima1234@email.com",
         "city": "Майкоп",
-        "status": "active"
+        "status": "inactive"
     },
     {
         "id": 2,
