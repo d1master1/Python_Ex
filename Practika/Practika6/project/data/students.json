@@ -1,0 +1,43 @@
+{
+  "groups": [
+    {
+      "name": "ИС-1",
+      "students": [
+        {
+          "login": "student2020-201",
+          "password_hash": "73a2af8864fc500fa49048bf3003776c19938f360e56bd03663866fb3087884a",
+          "name": "Скороходов Василий Босинович",
+          "group": "ИС-1"
+        },
+        {
+          "login": "student2020-202",
+          "password_hash": "03ac674216f3e15c761ee1a5e255f067953623c8b388b4459e13f978d7c846f4",
+          "name": "Тетрадкин Дима Романович",
+          "group": "ИС-1"
+        }
+      ]
+    },
+    {
+      "name": "ИС-2",
+      "students": [
+        {
+          "login": "student2020-211",
+          "password_hash": "fe2592b42a727e977f055947385b709cc82b16b9a87f88c6abf3900d65d0cdc3",
+          "name": "Пуджаев Пудж Пуджаевич",
+          "group": "ИС-2"
+        }
+      ]
+    },
+    {
+      "name": "ИП-2б",
+      "students": [
+        {
+          "login": "student2021-301",
+          "password_hash": "96cae35ce8a9b0244178bf28e4966c2ce1b8385723a96a6b838858cdd6ca0a1e",
+          "name": "Мясников Максим Владимирович",
+          "group": "ИП-2б"
+        }
+      ]
+    }
+  ]
+}
